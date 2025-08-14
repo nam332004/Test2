@@ -1,0 +1,25 @@
+.leftmain {
+    width: 60%;
+    background-color:yellowgreen;
+    height: 50px;
+    display:flex; 
+    align-items: center;
+    
+    
+
+}
+.rightmain {
+    
+    width:40%;
+    background-color: aqua;
+    height: 50px;
+    display:flex;
+    align-items: center;
+}
+.main{
+    width:100%;
+    display: flex;
+    
+    justify-content: space-between;
+    height: auto;
+}
